@@ -1,0 +1,1 @@
+# wujia-mahjong.github.io
